@@ -237,6 +237,9 @@ For the ESP-IDF version of T-Display-S3 examples, see [LilyGo-Display-IDF](https
 
 8. **How to adjust the charging current?** The default charging current is 500mA. See [issues/230](https://github.com/Xinyuan-LilyGO/T-Display-S3/issues/230).
 
+9. **Recommended internal battery size for T-Display S3 enclosure**
+  - Recommended 3.7V lithium polymer battery, 50mm long, 18mm wide, 7mm thick.
+
 ## LED Description
 
 | Function      | Color |
